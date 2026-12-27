@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subhana Manzoor | Web Developer</title>
+<meta name="description" content="Portfolio of Subhana Manzoor, a web developer building responsive websites.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f4;--card:#fff;--ink:#2a1024;--mut:#6d5467;--acc:#8c2f5d;--gold:#b98a54;--line:#e9d9df;--deep:#2a0f25}
+[data-theme=dark]{--bg:#180a16;--card:#261122;--ink:#f8ebf0;--mut:#c6a9bb;--acc:#eaa5bd;--gold:#d8ae78;--line:#47263f;--deep:#35152f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;line-height:1.15}
+h1{font-size:clamp(3rem,9vw,6.4rem);line-height:1}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:28px}
+h3{font-size:1.45rem;margin-bottom:6px}
+a{color:var(--acc);text-decoration:none}
+p{color:var(--mut)}
+.w{max-width:1120px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-block:14px}
+nav a{color:var(--ink);font-weight:600}
+.links{display:flex;gap:20px;flex-wrap:wrap;font-size:.92rem}
+.logo{font:500 1.5rem 'Bodoni Moda',serif}
+button,.btn{font:700 .95rem Manrope,sans-serif;padding:13px 28px;border-radius:99px;border:1px solid var(--acc);background:var(--acc);color:var(--bg);cursor:pointer;display:inline-block}
+.btn.alt{background:none;color:var(--acc)}
+nav .btn,#theme{padding:6px 14px;background:none;color:var(--ink);border-color:var(--line)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.3fr .8fr;gap:50px;align-items:center;padding-block:70px}
+.hero p{font-size:1.15rem;max-width:520px;margin:18px 0 30px}
+.role{font:600 1.3rem Manrope,sans-serif;color:var(--acc);margin-top:18px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.arch{position:relative;aspect-ratio:3/4;width:100%;max-width:360px;justify-self:center;border-radius:999px 999px 18px 18px;background:var(--deep);outline:1px solid var(--gold);outline-offset:12px;display:grid;place-items:center;overflow:hidden;font:500 9rem 'Bodoni Moda',serif;color:#e5bd8b}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+section{padding-block:80px}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:50px}
+.two p{margin-bottom:14px}
+dl div{padding:14px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--mut);font-size:.85rem}dd{font-weight:700}
+.band{background:var(--deep);color:#f8ebf0}
+.band p{color:#d5bccb}
+.group{display:grid;grid-template-columns:180px 1fr;gap:16px;padding:22px 0;border-top:1px solid #ffffff2b}
+.group h3{color:#e5bd8b}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags span{border:1px solid #ffffff40;border-radius:99px;padding:7px 18px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.svc{padding:28px 0;border-top:2px solid var(--gold)}
+.pro{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;color:var(--ink);transition:transform .25s}
+.card:hover{transform:translateY(-6px)}
+.shot{height:230px;display:grid;place-items:center;text-align:center;font:500 2.4rem 'Bodoni Moda',serif;background:var(--c);color:var(--t)}
+.card div+div{padding:22px 24px}
+.card strong{color:var(--acc)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+form{display:grid;gap:12px}
+input,textarea{font:inherit;padding:13px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+footer{border-top:1px solid var(--line);text-align:center;padding:30px;color:var(--mut)}
+@media(max-width:760px){.hero,.two,.contact,.group{grid-template-columns:1fr}.arch{max-width:270px}section{padding-block:55px}.links{order:3;width:100%;gap:14px}}
+.shot{position:relative;overflow:hidden}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .45s}
+.card:hover img,.card:focus-visible img{transform:scale(1.1)}
+.tags span,.btn,.links a,button{display:inline-block;transition:transform .25s,background-color .25s,color .25s}
+.tags span:hover,.tags span:active{transform:scale(1.18);background:#e5bd8b;color:#2a0f25}
+.btn:hover,.btn:active,.links a:hover,button:hover{transform:scale(1.1)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><div class="w">
+<a class="logo" href="#home">Subhana Manzoor</a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+<button id="theme" aria-label="Switch light or dark theme">☾</button>
+</div></nav>
+<main>
+<header class="w hero" id="home">
+<div>
+<h1>Subhana Manzoor</h1>
+<div class="role">Web Developer and Aspiring Software Engineer</div>
+<p>I build elegant, responsive websites that help your business make a memorable first impression.</p>
+<div class="btns"><a class="btn" href="#contact">Hire me</a><a class="btn alt" href="#projects">View my work</a></div>
+</div>
+<div class="arch">S<img src="photo.jpg" alt="Subhana Manzoor" onerror="this.remove()"></div>
+</header>
+<section id="about"><div class="w two">
+<div><h2>About me</h2>
+<p>I am an aspiring software engineer pursuing an Advanced Diploma in Software Engineering at Aptech, Gulshan-e-Hadeed. I have completed my second semester, including database studies, and am preparing to start my third.</p>
+<p>I enjoy building responsive websites and exploring how front-end designs connect with back-end logic and databases. I keep growing my skills through practical projects.</p></div>
+<dl><div><dt>Education</dt><dd>ADSE, Aptech Gulshan-e-Hadeed</dd></div><div><dt>Focus</dt><dd>Responsive and dynamic websites</dd></div><div><dt>Email</dt><dd><a href="mailto:subhanamanzoor308@gmail.com">subhanamanzoor308@gmail.com</a></dd></div></dl>
+</div></section>
+<section class="band" id="skills"><div class="w">
+<h2>Skills</h2>
+<div class="group"><h3>Front end</h3><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>jQuery</span></div></div>
+<div class="group"><h3>Back end</h3><div class="tags"><span>PHP</span><span>Laravel</span><span>MySQL</span></div></div>
+<div class="group"><h3>Tools</h3><div class="tags"><span>Git</span><span>GitHub</span></div></div>
+</div></section>
+<section id="services"><div class="w">
+<h2>What I can build for you</h2>
+<div class="grid">
+<div class="svc"><h3>Static websites</h3><p>Complete multi-page websites to present your business clearly.</p></div>
+<div class="svc"><h3>Responsive web design</h3><p>Pages that look right on phones, tablets and desktops.</p></div>
+<div class="svc"><h3>Dynamic websites</h3><p>Web applications built with PHP, Laravel and MySQL.</p></div>
+</div></div></section>
+<section id="projects"><div class="w">
+<h2>Selected projects</h2>
+<div class="grid pro">
+<a class="card" href="https://firstfashion-website.netlify.app/" target="_blank" rel="noopener"><div class="shot" style="--c:#e8c3cb;--t:#3b1430">Fashion<img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Ffirstfashion-website.netlify.app%2F%3Fv%3D2?w=900&h=600" alt="Screenshot of First Fashion Website" onerror="this.remove()"></div><div><h3>First Fashion Website</h3><p>A static fashion website.</p><strong>View live site</strong></div></a>
+<a class="card" href="https://perfume-website-luxury-perfumes.netlify.app/#gents" target="_blank" rel="noopener"><div class="shot" style="--c:#1d1419;--t:#e5bd8b">Luxury Perfumes<img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fperfume-website-luxury-perfumes.netlify.app%2F%3Fv%3D2?w=900&h=600" alt="Screenshot of Luxury Perfumes" onerror="this.remove()"></div><div><h3>Luxury Perfumes</h3><p>A perfume website with product categories.</p><strong>View live site</strong></div></a>
+<a class="card" href="https://simple-web-calculator-a4bb.netlify.app/" target="_blank" rel="noopener"><div class="shot" style="--c:#cdb6d8;--t:#2a1040">12 + 8 = 20<img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fsimple-web-calculator-a4bb.netlify.app%2F%3Fv%3D2?w=900&h=600" alt="Screenshot of Simple Web Calculator" onerror="this.remove()"></div><div><h3>Simple Web Calculator</h3><p>A calculator built for the web.</p><strong>View live site</strong></div></a>
+<a class="card" href="https://sheikhs-fumigation.netlify.app/" target="_blank" rel="noopener"><div class="shot" style="--c:#24554a;--t:#f2f7ee">Sheikhs Fumigation<img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fsheikhs-fumigation.netlify.app%2F%3Fv%3D2?w=900&h=600" alt="Screenshot of Fumigation Website" onerror="this.remove()"></div><div><h3>Fumigation Website</h3><p>A static business website.</p><strong>View live site</strong></div></a>
+</div></div></section>
+<section id="contact"><div class="w contact">
+<div><h2>Let’s work together</h2><p>Need a modern website for your business? Tell me about your project.</p>
+<p><a href="mailto:subhanamanzoor308@gmail.com">subhanamanzoor308@gmail.com</a></p>
+<div class="links"><a href="https://www.linkedin.com/in/subhana-manzoor-561233394/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/subhanamanzoor308-art" target="_blank" rel="noopener">GitHub</a><a href="https://www.instagram.com/developer.subhana" target="_blank" rel="noopener">Instagram</a></div></div>
+<form id="f"><input id="n" placeholder="Your name" aria-label="Your name" required><textarea id="m" rows="5" placeholder="Your project" aria-label="Your project" required></textarea><button>Open email to send</button></form>
+</div></section>
+</main>
+<footer>© 2026 Subhana Manzoor</footer>
+<script>
+const r=document.documentElement,b=document.getElementById('theme');
+function set(t){r.dataset.theme=t;b.textContent=t==='dark'?'☀':'☾'}
+set(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+b.onclick=()=>set(r.dataset.theme==='dark'?'light':'dark');
+document.getElementById('f').onsubmit=e=>{e.preventDefault();location.href='mailto:subhanamanzoor308@gmail.com?subject='+encodeURIComponent('Project enquiry from '+n.value)+'&body='+encodeURIComponent(m.value)};
+</script>
+</body>
+</html>
